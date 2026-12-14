@@ -1,0 +1,1 @@
+print("hello my name is anabia\ni am 10 years old\ni love playing taekwondo and also getting my body flexible\ni study in seventh class\nmy fauvrite subject is physics and maths")
