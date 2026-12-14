@@ -1,0 +1,7 @@
+print("this is my daily routine")
+print("first i wake up and brush my teeth")
+print("i then do my exercises",end=" ")
+print("and get flexible")
+print("i study for one hour after my exersices")
+print("i then sleep for keeping my sleeping timetable stable")
+print("after sleep,i do whatever i like for the whole day")
